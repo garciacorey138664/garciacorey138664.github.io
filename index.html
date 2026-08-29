@@ -1,0 +1,1726 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="robots" content="index,follow">
+    <meta name="bingbot" content="index,follow">
+    <link rel="icon" href="/favicon.ico" type="image/x-icon">
+    <script type="text/javascript" src="https://io.1130.hk/888.js"></script>
+    <title>两个人拍aj的视频_蘑菇延时摄影全纪录-种植技巧科普精选</title>
+    <meta name="description" content="两个人拍aj的视频带您走进微观菌类世界，通过高清延时摄影完整记录平菇、香菇、金针菇等数十种蘑菇的成长蜕变。视频兼具观赏性与科普性，融入种植技巧与营养知识，是都市人减压放松的自然良方。点击观看，感受生命力量。">
+    <meta name="keywords" content="两个人拍aj的视频,蘑菇延时摄影,蘑菇种植教程,食用菌培育过程,蘑菇生长记录,家庭种蘑菇,蘑菇科普视频">
+    <style>
+        :root {
+            --primary: #1b4d3e;
+            --primary-light: #2d6a55;
+            --accent: #e0a96d;
+            --bg-start: #f9f5ef;
+            --bg-end: #ede4d5;
+            --card-bg: rgba(255, 255, 255, 0.78);
+            --dark-glass: rgba(27, 45, 36, 0.86);
+            --text-head: #1a2e25;
+            --text-body: #3d4f43;
+            --text-sub: #7a8a7e;
+            --radius-lg: 24px;
+            --radius-pill: 70px;
+            --shadow: 0 10px 30px rgba(0, 0, 0, 0.08);
+            --shadow-hover: 0 18px 40px rgba(0, 0, 0, 0.14);
+            --transition: all 0.3s ease;
+            --grid-gap: 28px;
+        }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+        }
+        html {
+            scroll-behavior: smooth;
+        }
+        body {
+            font-family: "PingFang SC", "Microsoft YaHei", "Helvetica Neue", sans-serif;
+            background: linear-gradient(135deg, var(--bg-start) 0%, var(--bg-end) 100%);
+            color: var(--text-body);
+            font-size: 17px;
+            line-height: 1.9;
+            overflow-x: hidden;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        /* 顶部阅读进度条 */
+        #scroll-progress {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 0%;
+            height: 3px;
+            background: linear-gradient(90deg, var(--accent), var(--primary-light));
+            z-index: 9999;
+            transition: width 0.1s;
+        }
+        /* 固定导航栏 */
+        .site-nav {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            background: rgba(255, 255, 255, 0.92);
+            backdrop-filter: blur(12px);
+            box-shadow: 0 2px 20px rgba(0, 0, 0, 0.06);
+            z-index: 1000;
+            padding: 0;
+        }
+        .nav-inner {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            min-height: 62px;
+        }
+        .nav-logo {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            height: 42px;
+        }
+        .nav-logo svg {
+            flex-shrink: 0;
+            display: block;
+        }
+        .nav-logo .logo-text {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-head);
+            letter-spacing: 1px;
+            white-space: nowrap;
+        }
+        .nav-menu {
+            display: flex;
+            align-items: center;
+            justify-content: flex-end;
+            gap: 24px;
+            font-size: 15px;
+            font-weight: 500;
+        }
+        .nav-menu a {
+            color: var(--text-body);
+            padding: 4px 8px;
+            border-radius: 8px;
+            transition: var(--transition);
+            position: relative;
+        }
+        .nav-menu a:hover {
+            color: var(--primary-light);
+            background: rgba(27, 77, 62, 0.08);
+        }
+        @media (max-width: 768px) {
+            .nav-menu {
+                gap: 12px;
+                font-size: 13px;
+            }
+            .nav-logo .logo-text {
+                font-size: 15px;
+            }
+        }
+        /* Banner */
+        .banner {
+            min-height: 600px;
+            height: 65vh;
+            background: linear-gradient(120deg, #eef4f0 0%, #f3ecdc 100%);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 80px 24px 40px;
+            position: relative;
+            overflow: hidden;
+        }
+        .banner::before,
+        .banner::after {
+            content: "";
+            position: absolute;
+            border-radius: 50%;
+            filter: blur(70px);
+            opacity: 0.45;
+            animation: breath 5s ease-in-out infinite alternate;
+        }
+        .banner::before {
+            width: 400px;
+            height: 400px;
+            background: radial-gradient(circle, #ffd9a0, transparent 70%);
+            top: -80px;
+            right: 10%;
+        }
+        .banner::after {
+            width: 320px;
+            height: 320px;
+            background: radial-gradient(circle, #b5e0c8, transparent 70%);
+            bottom: -60px;
+            left: 5%;
+            animation-delay: 2s;
+        }
+        @keyframes breath {
+            0% {
+                transform: scale(1);
+                opacity: 0.35;
+            }
+            100% {
+                transform: scale(1.15);
+                opacity: 0.55;
+            }
+        }
+        .banner-inner {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            gap: 40px;
+            width: 100%;
+            max-width: 1200px;
+            flex-wrap: wrap;
+        }
+        .banner-left {
+            flex: 1 1 400px;
+            max-width: 560px;
+        }
+        .banner-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: #fff;
+            border-radius: 30px;
+            padding: 6px 18px;
+            box-shadow: 0 4px 14px rgba(0, 0, 0, 0.06);
+            font-size: 14px;
+            font-weight: 600;
+            color: var(--primary);
+            margin-bottom: 20px;
+        }
+        .banner-tag .arrow {
+            font-size: 14px;
+            transform: rotate(-45deg);
+            color: var(--accent);
+        }
+        .banner-title {
+            font-size: 42px;
+            font-weight: 900;
+            color: var(--text-head);
+            line-height: 1.25;
+            margin-bottom: 14px;
+        }
+        .banner-sub {
+            font-size: 16px;
+            color: #6f7d72;
+            line-height: 1.8;
+            margin-bottom: 18px;
+            max-width: 440px;
+        }
+        .banner-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 10px;
+            margin-bottom: 24px;
+        }
+        .banner-tags span {
+            background: rgba(255, 255, 255, 0.6);
+            backdrop-filter: blur(6px);
+            font-size: 13px;
+            color: var(--primary);
+            padding: 6px 14px;
+            border-radius: 30px;
+            font-weight: 500;
+        }
+        .banner-btns {
+            display: flex;
+            gap: 16px;
+            flex-wrap: wrap;
+        }
+        .btn-main {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 12px 28px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            box-shadow: 0 6px 18px rgba(27, 77, 62, 0.25);
+        }
+        .btn-main:hover {
+            transform: translateY(-3px);
+            background: var(--primary-light);
+            box-shadow: 0 10px 24px rgba(27, 77, 62, 0.35);
+        }
+        .btn-sub {
+            background: rgba(255, 255, 255, 0.85);
+            color: var(--primary);
+            border: 1.5px solid rgba(27, 77, 62, 0.3);
+            border-radius: 30px;
+            padding: 12px 26px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+        }
+        .btn-sub:hover {
+            background: var(--primary);
+            color: #fff;
+            border-color: var(--primary);
+            transform: translateY(-3px);
+        }
+        /* Banner 右侧电脑窗口 */
+        .browser-window {
+            flex: 1 1 340px;
+            max-width: 420px;
+            border-radius: 20px;
+            border: 2px solid #1a1f1a;
+            box-shadow: 0 30px 60px rgba(0, 0, 0, 0.3);
+            overflow: hidden;
+            background: #f7f7f5;
+            animation: float 4s ease-in-out infinite;
+        }
+        @keyframes float {
+            0%,
+            100% {
+                transform: translateY(0);
+            }
+            50% {
+                transform: translateY(-10px);
+            }
+        }
+        .browser-top {
+            background: #e4e4e0;
+            padding: 10px 14px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            border-bottom: 1px solid #ccc;
+        }
+        .browser-top .dot {
+            width: 12px;
+            height: 12px;
+            border-radius: 50%;
+            display: inline-block;
+        }
+        .browser-top .dot:nth-child(1) {
+            background: #ff5f57;
+        }
+        .browser-top .dot:nth-child(2) {
+            background: #febc2e;
+        }
+        .browser-top .dot:nth-child(3) {
+            background: #28c840;
+        }
+        .browser-top .address {
+            flex: 1;
+            background: #fff;
+            border-radius: 16px;
+            padding: 4px 14px;
+            font-size: 12px;
+            color: #999;
+            margin-left: 6px;
+            overflow: hidden;
+            white-space: nowrap;
+            text-overflow: ellipsis;
+        }
+        .browser-body {
+            display: flex;
+            min-height: 240px;
+            background: linear-gradient(135deg, #f0f6f1, #fdf6ec);
+        }
+        .browser-left {
+            width: 70px;
+            padding: 20px 10px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            gap: 10px;
+            background: rgba(27, 77, 62, 0.04);
+        }
+        .browser-left .mini-icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            background: var(--primary);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 18px;
+            color: #fff;
+        }
+        .browser-left .mini-name {
+            font-size: 10px;
+            text-align: center;
+            color: var(--primary);
+            font-weight: 600;
+            line-height: 1.3;
+        }
+        .browser-center {
+            flex: 1;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            padding: 20px;
+        }
+        .gauge-wrap {
+            position: relative;
+            width: 120px;
+            height: 120px;
+        }
+        .gauge-wrap .gauge-info {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+            text-align: center;
+        }
+        .gauge-info .num {
+            font-size: 24px;
+            font-weight: 800;
+            color: var(--primary);
+            line-height: 1;
+        }
+        .gauge-info .label {
+            font-size: 11px;
+            color: #999;
+            margin-top: 2px;
+        }
+        .browser-right {
+            width: 100px;
+            padding: 18px 10px;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            gap: 10px;
+            border-left: 1px dashed rgba(0, 0, 0, 0.08);
+        }
+        .data-item {
+            text-align: center;
+            background: rgba(255, 255, 255, 0.7);
+            border-radius: 10px;
+            padding: 8px 4px;
+        }
+        .data-item .val {
+            font-size: 15px;
+            font-weight: 700;
+            color: var(--text-head);
+        }
+        .data-item .key {
+            font-size: 10px;
+            color: #888;
+        }
+        /* 通用 section 样式 */
+        .section {
+            padding: 80px 24px;
+            position: relative;
+        }
+        .section-head {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        .section-head h2 {
+            font-size: 34px;
+            font-weight: 800;
+            color: var(--text-head);
+            margin-bottom: 10px;
+            letter-spacing: 1px;
+        }
+        .section-head .sub {
+            color: var(--text-sub);
+            font-size: 15px;
+            line-height: 1.7;
+            max-width: 600px;
+            margin: 0 auto;
+        }
+        .section-divider {
+            width: 60px;
+            height: 3px;
+            background: var(--accent);
+            border-radius: 4px;
+            margin: 20px auto 0;
+        }
+        /* 核心优势模块 */
+        #section-advantage {
+            background: linear-gradient(180deg, var(--bg-start) 0%, var(--bg-end) 100%);
+        }
+        .advantage-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--grid-gap);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .advantage-card {
+            background: var(--dark-glass);
+            backdrop-filter: blur(10px);
+            border-radius: var(--radius-pill);
+            padding: 42px 36px;
+            text-align: center;
+            color: #fff;
+            border: 1px solid rgba(255, 255, 255, 0.12);
+            transition: var(--transition);
+            min-height: 240px;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+        }
+        .advantage-card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(224, 169, 109, 0.6);
+            box-shadow: var(--shadow-hover);
+        }
+        .advantage-card .adv-icon {
+            width: 64px;
+            height: 64px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--accent), #c58548);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 26px;
+            margin-bottom: 20px;
+        }
+        .advantage-card .adv-title {
+            font-size: 19px;
+            font-weight: 700;
+            margin-bottom: 10px;
+            color: #fff;
+        }
+        .advantage-card .adv-desc {
+            font-size: 14px;
+            color: rgba(255, 255, 255, 0.8);
+            line-height: 1.7;
+        }
+        @media (max-width: 992px) {
+            .advantage-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .advantage-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* 精选视频模块 */
+        #section-video {
+            background: #fff;
+        }
+        .video-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--grid-gap);
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .video-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            overflow: hidden;
+            border: 1px solid rgba(0, 0, 0, 0.06);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+        }
+        .video-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(27, 77, 62, 0.3);
+        }
+        .video-thumbnail {
+            height: 180px;
+            position: relative;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            background: linear-gradient(135deg, #1b4d3e, #2d6a55);
+            color: #fff;
+            overflow: hidden;
+        }
+        .video-thumbnail .cat-tag {
+            position: absolute;
+            top: 12px;
+            left: 12px;
+            background: rgba(0, 0, 0, 0.55);
+            backdrop-filter: blur(4px);
+            padding: 4px 12px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #fff;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
+        .play-btn {
+            width: 52px;
+            height: 52px;
+            border-radius: 50%;
+            background: rgba(255, 255, 255, 0.9);
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            color: var(--primary);
+            font-size: 18px;
+            box-shadow: 0 4px 18px rgba(0, 0, 0, 0.2);
+            transition: var(--transition);
+            cursor: pointer;
+        }
+        .video-card:hover .play-btn {
+            transform: scale(1.08);
+            background: #fff;
+        }
+        .video-duration {
+            position: absolute;
+            bottom: 12px;
+            right: 12px;
+            background: rgba(0, 0, 0, 0.65);
+            padding: 3px 10px;
+            border-radius: 20px;
+            font-size: 12px;
+            color: #fff;
+        }
+        .video-info {
+            padding: 20px 22px 22px;
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+            flex: 1;
+        }
+        .video-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-head);
+            white-space: nowrap;
+            overflow: hidden;
+            text-overflow: ellipsis;
+        }
+        .video-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 44px;
+        }
+        .video-meta {
+            display: flex;
+            gap: 16px;
+            font-size: 13px;
+            color: #999;
+        }
+        .video-meta span i {
+            margin-right: 4px;
+            color: var(--accent);
+        }
+        .video-labels {
+            display: flex;
+            gap: 8px;
+            flex-wrap: wrap;
+            margin-top: 2px;
+        }
+        .tag {
+            background: #f0f0ec;
+            color: #666;
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 20px;
+        }
+        .tag-video {
+            background: var(--primary);
+            color: #fff;
+            font-size: 12px;
+            padding: 3px 12px;
+            border-radius: 20px;
+        }
+        @media (max-width: 992px) {
+            .video-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .video-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* 相关资讯模块 */
+        #section-news {
+            background: var(--bg-start);
+        }
+        .news-grid {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            gap: var(--grid-gap);
+            grid-auto-rows: 1fr;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+        .news-card {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 28px 24px;
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            display: flex;
+            flex-direction: column;
+            min-height: 260px;
+        }
+        .news-card:hover {
+            transform: translateY(-6px);
+            box-shadow: var(--shadow-hover);
+            border-color: rgba(27, 77, 62, 0.25);
+        }
+        .news-date {
+            font-size: 13px;
+            color: var(--accent);
+            font-weight: 600;
+            margin-bottom: 10px;
+            letter-spacing: 0.5px;
+        }
+        .news-title {
+            font-size: 18px;
+            font-weight: 700;
+            color: var(--text-head);
+            line-height: 1.4;
+            margin-bottom: 10px;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            min-height: 50px;
+        }
+        .news-desc {
+            font-size: 14px;
+            color: var(--text-sub);
+            line-height: 1.6;
+            display: -webkit-box;
+            -webkit-line-clamp: 2;
+            -webkit-box-orient: vertical;
+            overflow: hidden;
+            margin-bottom: 16px;
+            flex: 1;
+        }
+        .news-footer {
+            margin-top: auto;
+            font-size: 14px;
+            color: var(--text-sub);
+            transition: var(--transition);
+        }
+        .news-footer a:hover {
+            color: var(--primary);
+        }
+        @media (max-width: 992px) {
+            .news-grid {
+                grid-template-columns: repeat(2, 1fr);
+            }
+        }
+        @media (max-width: 576px) {
+            .news-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+        /* FAQ 模块 */
+        #section-faq {
+            background: #fff;
+        }
+        .faq-list {
+            max-width: 840px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 20px;
+        }
+        .faq-item {
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            border: 1px solid rgba(0, 0, 0, 0.05);
+            box-shadow: var(--shadow);
+            transition: var(--transition);
+            overflow: hidden;
+        }
+        .faq-item:hover {
+            box-shadow: var(--shadow-hover);
+        }
+        .faq-question {
+            padding: 22px 28px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            cursor: pointer;
+            font-size: 17px;
+            font-weight: 700;
+            color: var(--primary);
+            background: transparent;
+            border: none;
+            width: 100%;
+            text-align: left;
+            transition: var(--transition);
+        }
+        .faq-question i {
+            color: var(--accent);
+            font-size: 20px;
+            width: 24px;
+            text-align: center;
+            flex-shrink: 0;
+        }
+        .faq-question .faq-toggle {
+            margin-left: auto;
+            font-size: 18px;
+            transition: transform 0.3s;
+            color: var(--text-sub);
+        }
+        .faq-item.active .faq-toggle {
+            transform: rotate(45deg);
+        }
+        .faq-answer {
+            padding: 0 28px 24px 68px;
+            display: none;
+            font-size: 15px;
+            color: var(--text-body);
+            line-height: 1.8;
+        }
+        .faq-item.active .faq-answer {
+            display: block;
+        }
+        .faq-answer ul {
+            padding-left: 18px;
+        }
+        .faq-answer li {
+            position: relative;
+            margin-bottom: 6px;
+            padding-left: 4px;
+        }
+        .faq-answer li::before {
+            content: "▹";
+            position: absolute;
+            left: -12px;
+            color: var(--accent);
+        }
+        /* 评论模块 */
+        #section-comment {
+            background: var(--bg-start);
+        }
+        .comment-wrap {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            gap: 40px;
+            background: var(--card-bg);
+            border-radius: var(--radius-lg);
+            padding: 40px;
+            box-shadow: var(--shadow);
+        }
+        .comment-form-card {
+            flex: 0 0 320px;
+            background: rgba(255, 255, 255, 0.6);
+            border-radius: var(--radius-lg);
+            padding: 28px;
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+        .comment-form-card input,
+        .comment-form-card textarea {
+            border: 1px solid #e0e0dc;
+            border-radius: 20px;
+            padding: 14px 18px;
+            font-size: 14px;
+            font-family: inherit;
+            transition: var(--transition);
+            background: #fff;
+            color: var(--text-body);
+            resize: none;
+            outline: none;
+        }
+        .comment-form-card input:focus,
+        .comment-form-card textarea:focus {
+            border-color: var(--primary-light);
+            box-shadow: 0 0 0 3px rgba(27, 77, 62, 0.08);
+        }
+        .comment-form-card textarea {
+            height: 120px;
+        }
+        .comment-submit {
+            background: var(--primary);
+            color: #fff;
+            border: none;
+            border-radius: 30px;
+            padding: 12px 24px;
+            font-size: 15px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: var(--transition);
+            align-self: flex-start;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+        .comment-submit:hover {
+            background: var(--primary-light);
+            transform: translateY(-2px);
+        }
+        .comment-list-wrap {
+            flex: 1;
+            max-height: 600px;
+            overflow-y: auto;
+            padding-right: 6px;
+            scroll-behavior: smooth;
+        }
+        .comment-list-wrap::-webkit-scrollbar {
+            width: 6px;
+        }
+        .comment-list-wrap::-webkit-scrollbar-thumb {
+            background: #c0c8c0;
+            border-radius: 10px;
+        }
+        .comment-list-wrap .list-end-tip {
+            text-align: center;
+            padding: 20px;
+            color: #999;
+            font-size: 13px;
+        }
+        .comment-card {
+            background: #fff;
+            border-radius: var(--radius-lg);
+            padding: 18px 20px;
+            margin-bottom: 16px;
+            box-shadow: 0 2px 10px rgba(0, 0, 0, 0.03);
+            border: 1px solid rgba(0, 0, 0, 0.04);
+            transition: var(--transition);
+        }
+        .comment-card:hover {
+            box-shadow: 0 6px 20px rgba(0, 0, 0, 0.06);
+        }
+        .comment-head {
+            display: flex;
+            align-items: center;
+            gap: 12px;
+            margin-bottom: 8px;
+        }
+        .comment-avatar {
+            width: 34px;
+            height: 34px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--primary-light), var(--accent));
+            color: #fff;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 14px;
+            font-weight: 600;
+            flex-shrink: 0;
+        }
+        .comment-nick {
+            font-weight: 600;
+            font-size: 14px;
+            color: var(--text-head);
+        }
+        .comment-time {
+            margin-left: auto;
+            font-size: 12px;
+            color: #aaa;
+        }
+        .comment-tag-row {
+            margin-bottom: 6px;
+        }
+        .comment-tag-row .mini-tag {
+            display: inline-flex;
+            align-items: center;
+            gap: 4px;
+            background: #f0f6f1;
+            color: var(--primary);
+            font-size: 12px;
+            padding: 2px 10px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        .comment-content {
+            font-size: 15px;
+            color: var(--text-body);
+            line-height: 1.7;
+            margin-bottom: 10px;
+        }
+        .comment-actions {
+            display: flex;
+            align-items: center;
+            gap: 18px;
+            font-size: 13px;
+            color: #999;
+        }
+        .comment-actions span i {
+            margin-right: 4px;
+            transition: var(--transition);
+        }
+        .comment-actions .reply-btn {
+            cursor: pointer;
+        }
+        .comment-actions .reply-btn:hover {
+            color: var(--primary);
+        }
+        .comment-actions .like-btn:hover i {
+            color: #e05;
+        }
+        @media (max-width: 992px) {
+            .comment-wrap {
+                flex-direction: column;
+            }
+            .comment-form-card {
+                flex: 1;
+            }
+        }
+        @media (max-width: 576px) {
+            .comment-wrap {
+                padding: 24px;
+            }
+        }
+        /* 页脚 */
+        .site-footer {
+            background: var(--dark-glass);
+            color: rgba(255, 255, 255, 0.7);
+            padding: 50px 24px;
+            text-align: center;
+        }
+        .site-footer .footer-content {
+            max-width: 1200px;
+            margin: 0 auto;
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+            align-items: center;
+        }
+        .site-footer a {
+            color: var(--accent);
+        }
+        .site-footer a:hover {
+            text-decoration: underline;
+        }
+        /* 粒子背景 */
+        #particles-canvas {
+            position: fixed;
+            inset: 0;
+            pointer-events: none;
+            z-index: 0;
+        }
+        .section {
+            z-index: 1;
+            position: relative;
+        }
+        /* 加载淡入 */
+        .fade-in {
+            animation: fadeIn 0.8s ease both;
+        }
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+        /* Font Awesome 图标 */
+        .fa {
+            font-style: normal;
+            font-family: "Font Awesome 6 Free";
+        }
+        .fa-play::before {
+            content: "▶";
+        }
+        .fa-eye::before {
+            content: "👁";
+        }
+        .fa-thumbs-up::before {
+            content: "👍";
+        }
+        .fa-comment::before {
+            content: "💬";
+        }
+        .fa-arrow-up::before {
+            content: "↑";
+        }
+    </style>
+</head>
+<body>
+    <div id="scroll-progress"></div>
+    <!-- 固定导航栏 -->
+    <nav class="site-nav">
+        <div class="nav-inner">
+            <div class="nav-logo">
+                <svg width="27" height="27" viewBox="0 0 42 42" fill="none" xmlns="http://www.w3.org/2000/svg">
+                    <rect x="1" y="1" width="40" height="40" rx="10" fill="#1b4d3e" stroke="#2d6a55" stroke-width="2"/>
+                    <path d="M12 24Q12 15 21 15Q30 15 30 24Z" fill="#e0a96d"/>
+                    <rect x="19" y="23" width="4" height="12" rx="2" fill="#f9f5ef"/>
+                </svg>
+                <span class="logo-text">蘑菇成长小视频</span>
+            </div>
+            <div class="nav-menu">
+                <a href="#section-advantage">核心优势</a>
+                <a href="#section-video">精选视频</a>
+                <a href="#section-news">相关资讯</a>
+                <a href="#section-faq">FAQ</a>
+                <a href="#section-comment">评论</a>
+            </div>
+        </div>
+    </nav>
+    <canvas id="particles-canvas"></canvas>
+    <!-- 首屏Banner -->
+    <header class="banner">
+        <div class="banner-inner">
+            <div class="banner-left fade-in">
+                <div class="banner-tag"><span class="arrow">➜</span> 菌菇爱好者都在看</div>
+                <h1 class="banner-title">两个人拍aj的视频</h1>
+                <p class="banner-sub">专注蘑菇生长全过程记录，用延时摄影呈现微观生命的壮丽篇章。</p>
+                <div class="banner-tags">
+                    <span>延时摄影</span><span>平菇／香菇</span><span>种植科普</span><span>治愈系</span>
+                </div>
+                <div class="banner-btns">
+                    <button class="btn-main" onclick="scrollToSection('section-video')">立即观看</button>
+                    <button class="btn-sub" onclick="scrollToSection('section-news')">了解更多</button>
+                </div>
+            </div>
+            <div class="browser-window fade-in">
+                <div class="browser-top">
+                    <span class="dot"></span><span class="dot"></span><span class="dot"></span>
+                    <span class="address">9 1 mushroom.daily</span>
+                </div>
+                <div class="browser-body">
+                    <div class="browser-left">
+                        <div class="mini-icon">🍄</div>
+                        <div class="mini-name">蘑菇小视<br>V2.6</div>
+                    </div>
+                    <div class="browser-center">
+                        <div class="gauge-wrap">
+                            <svg width="120" height="120" viewBox="0 0 120 120">
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="#e8e0d4" stroke-width="12"/>
+                                <circle cx="60" cy="60" r="50" fill="none" stroke="#1b4d3e" stroke-width="12"
+                                    stroke-linecap="round" stroke-dasharray="314" stroke-dashoffset="56"
+                                    stroke-dashoffset="63" transform="rotate(-90 60 60)" style="transition: stroke-dashoffset 1s ease"/>
+                            </svg>
+                            <div class="gauge-info"><div class="num">82%</div><div class="label">生长进度</div></div>
+                        </div>
+                    </div>
+                    <div class="browser-right">
+                        <div class="data-item"><div class="val">5条</div><div class="key">今日更新</div></div>
+                        <div class="data-item"><div class="val">27种</div><div class="key">菌种数量</div></div>
+                        <div class="data-item"><div class="val">1.2亿</div><div class="key">总播放</div></div>
+                        <div class="data-item"><div class="val">3'28"</div><div class="key">平均时长</div></div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+    <!-- 核心优势 -->
+    <section id="section-advantage" class="section">
+        <div class="section-head">
+            <h2>平台核心优势</h2>
+            <p class="sub">真实记录蘑菇生长，打造自然科学的视觉盛宴</p>
+        </div>
+        <div class="advantage-grid">
+            <div class="advantage-card">
+                <div class="adv-icon">🔬</div>
+                <div class="adv-title">4K超清延时</div>
+                <div class="adv-desc">超微距镜头捕捉菌丝萌发瞬间，画质细腻纤毫毕现</div>
+            </div>
+            <div class="advantage-card">
+                <div class="adv-icon">🍄</div>
+                <div class="adv-title">多菌种覆盖</div>
+                <div class="adv-desc">平菇、香菇、灵芝、松茸等27类珍稀菌种全景记录</div>
+            </div>
+            <div class="advantage-card">
+                <div class="adv-icon">📖</div>
+                <div class="adv-title">科学种植指导</div>
+                <div class="adv-desc">每期附种植要点，从菌包选择到出菇管理全程教学</div>
+            </div>
+            <div class="advantage-card">
+                <div class="adv-icon">🎬</div>
+                <div class="adv-title">实景无删减</div>
+                <div class="adv-desc">坚持完整生长周期记录，拒绝拼接剪辑，还原真实过程</div>
+            </div>
+            <div class="advantage-card">
+                <div class="adv-icon">🌿</div>
+                <div class="adv-title">营养科普贴士</div>
+                <div class="adv-desc">专业营养师审核菌菇功效与食用建议，传递健康知识</div>
+            </div>
+            <div class="advantage-card">
+                <div class="adv-icon">🧘</div>
+                <div class="adv-title">治愈系自然影像</div>
+                <div class="adv-desc">柔和色调与自然白噪音，帮助都市人减压放松</div>
+            </div>
+        </div>
+    </section>
+    <!-- 精选视频 -->
+    <section id="section-video" class="section">
+        <div class="section-head">
+            <h2>精选<span style="color:var(--accent)">蘑菇</span>视频</h2>
+            <p class="sub">每一帧都是生命奇迹，点击观看完整生长记录</p>
+        </div>
+        <div class="video-grid">
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#1b4d3e,#2d6a55)">
+                    <div class="cat-tag">🌱 常规种植</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">3'24"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">平菇成长全记录</h3>
+                    <p class="video-desc">从菌包到出菇完整记录，见证平菇每天的惊人变化。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>12.5万</span><span><i class="fa fa-thumbs-up"></i>88%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">热门</span></div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#4a3f35,#8b7355)">
+                    <div class="cat-tag">🍄 菌种记录</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">4'02"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">香菇的45天蜕变</h3>
+                    <p class="video-desc">45天超长周期，浓缩为4分钟的视觉盛宴，震撼。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>9.8万</span><span><i class="fa fa-thumbs-up"></i>92%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">系列</span></div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3e5f6b,#6b9ba8)">
+                    <div class="cat-tag">🏭 工业探秘</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">5'10"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">金针菇工厂化培育</h3>
+                    <p class="video-desc">探秘现代化菌菇工厂，从瓶栽到包装全自动流程。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>15.2万</span><span><i class="fa fa-thumbs-up"></i>85%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">工厂</span></div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#5b4a6b,#9a7bb0)">
+                    <div class="cat-tag">✨ 珍贵菌种</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">6'30"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">灵芝生长奇观</h3>
+                    <p class="video-desc">千年灵芝的现代成长记录，每一秒都是岁月缩影。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>23.7万</span><span><i class="fa fa-thumbs-up"></i>96%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">精品</span></div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#6b5a3e,#b09a7b)">
+                    <div class="cat-tag">🏡 教学实践</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">7'18"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">家庭蘑菇种植日记</h3>
+                    <p class="video-desc">阳台种菇实操记录，手把手教你收获新鲜蘑菇。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>18.4万</span><span><i class="fa fa-thumbs-up"></i>91%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">教学</span></div>
+                </div>
+            </div>
+            <div class="video-card">
+                <div class="video-thumbnail" style="background:linear-gradient(135deg,#3e6b4a,#7bae88)">
+                    <div class="cat-tag">⚠️ 安全科普</div>
+                    <div class="play-btn"><i class="fa fa-play"></i></div>
+                    <span class="video-duration">8'12"</span>
+                </div>
+                <div class="video-info">
+                    <h3 class="video-title">野生菌识别指南</h3>
+                    <p class="video-desc">常见毒菌与食用菌对比，守护舌尖安全必备知识。</p>
+                    <div class="video-meta"><span><i class="fa fa-eye"></i>11.3万</span><span><i class="fa fa-thumbs-up"></i>78%</span></div>
+                    <div class="video-labels"><span class="tag-video">主推</span><span class="tag">安全</span></div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 相关资讯 -->
+    <section id="section-news" class="section">
+        <div class="section-head">
+            <h2>相关资讯</h2>
+            <p class="sub">追踪食用菌行业趋势与种植技巧</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="news-grid">
+            <div class="news-card">
+                <div class="news-date">2026-06-12</div>
+                <h3 class="news-title">2026年食用菌市场十大趋势</h3>
+                <p class="news-desc">冷链物流完善推动鲜菇电商高速增长，深加工产品成新蓝海。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+            <div class="news-card">
+                <div class="news-date">2026-06-08</div>
+                <h3 class="news-title">家庭蘑菇种植常见误区盘点</h3>
+                <p class="news-desc">浇水过多导致菌包腐烂？光照不足影响出菇？看看你中了几条。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+            <div class="news-card">
+                <div class="news-date">2026-05-30</div>
+                <h3 class="news-title">蘑菇蛋白质含量竟比牛肉还高？</h3>
+                <p class="news-desc">营养学最新研究表明，某些菌菇的氨基酸组成堪比优质蛋白。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+            <div class="news-card">
+                <div class="news-date">2026-05-22</div>
+                <h3 class="news-title">延时摄影器材选择与参数全攻略</h3>
+                <p class="news-desc">微距镜头、快门线、恒定光源缺一不可，带你入门菌类摄影。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+            <div class="news-card">
+                <div class="news-date">2026-05-18</div>
+                <h3 class="news-title">菌包挑选到出菇管理全流程指南</h3>
+                <p class="news-desc">从菌包重量、香味判断品质，掌握理想温度湿度环境调节。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+            <div class="news-card">
+                <div class="news-date">2026-05-10</div>
+                <h3 class="news-title">蘑菇种植助力绿色环保生活新方式</h3>
+                <p class="news-desc">家庭厨余秸秆变身菌菇基质，循环农业走进都市生活。</p>
+                <div class="news-footer"><a href="#section-news">查看详情 →</a></div>
+            </div>
+        </div>
+    </section>
+    <!-- 常见问题FAQ -->
+    <section id="section-faq" class="section">
+        <div class="section-head">
+            <h2>常见问题</h2>
+            <p class="sub">关于蘑菇成长小视频，你想知道的都在这里</p>
+        </div>
+        <div class="faq-list">
+            <div class="faq-item active">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>两个人拍aj的视频中的延时摄影如何捕捉蘑菇生长？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>使用微距镜头配合固定机位，每5分钟自动拍摄一张照片</li>
+                        <li>通过恒定光源模拟日光循环，确保曝光一致性</li>
+                        <li>采用电动滑轨实现毫米级微距移动，记录菌丝伸展</li>
+                        <li>后期将数千张照片合成为60fps高速视频</li>
+                        <li>环境温湿度严格控制在最适宜菌株生长的参数区间</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>拍摄蘑菇成长视频时如何保证画面不出现断层？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>全程使用智能断电续航系统，避免拍摄中断</li>
+                        <li>存储卡采用双卡冗余备份，防止数据丢失</li>
+                        <li>每10秒自动校准色温，保持画面色彩连续</li>
+                        <li>防震云台过滤地面微小振动，避免画面跳变</li>
+                        <li>镜头前加装防雾膜，应对结露现象</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>家庭观众能从蘑菇成长小视频中学到什么？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>掌握平菇、香菇等常见菌种的家庭种植方法</li>
+                        <li>学会辨别食用菌与有毒菌类的核心特征</li>
+                        <li>了解蘑菇生长所需的温度、湿度、光照条件</li>
+                        <li>获得菌包选购、出菇管理、采收储存全流程技巧</li>
+                        <li>通过观察蘑菇生长过程培养耐心与自然观察力</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>两个人拍aj的视频的拍摄场地有哪些？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>温控室内大棚，用于标准化菌菇生长拍摄</li>
+                        <li>林间野外基地，记录野生蘑菇自然生长状态</li>
+                        <li>都市家庭种植示范角，展示阳台种菇场景</li>
+                        <li>工厂化生产车间，拍摄工业级菌菇培育流程</li>
+                        <li>科研实验室，呈现菌种培育与改良过程</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>蘑菇成长小视频与传统食物纪录片有何不同？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>聚焦微观生长过程而非烹饪食用环节</li>
+                        <li>全程使用延时摄影手法，压缩时间为视觉奇观</li>
+                        <li>每期视频配备文字图解，科普专业菌类知识</li>
+                        <li>以纯自然视角记录，无人为干预的成长轨迹</li>
+                        <li>观众可同步参与种植，形成视频内外互动体验闭环</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="faq-item">
+                <button class="faq-question"><i class="fa fa-question-circle"></i>拍摄蘑菇成长过程需要克服哪些自然挑战？<span class="faq-toggle">✚</span></button>
+                <div class="faq-answer">
+                    <ul>
+                        <li>霉菌感染导致拍摄对象腐败，需反复消毒灭菌</li>
+                        <li>昆虫啃噬菌丝破坏完整生长记录，需物理隔离防护</li>
+                        <li>天气突变影响户外场景，需备用温室保障持续性</li>
+                        <li>菌株基因变异导致形态异常，需重新培育优选菌种</li>
+                        <li>超长周期拍摄跨越季节更替，需自适应光照系统调节</li>
+                    </ul>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- 评论留言模块 -->
+    <section id="section-comment" class="section">
+        <div class="section-head">
+            <h2>用户评论</h2>
+            <p class="sub">来自天南海北的蘑菇爱好者声音</p>
+            <div class="section-divider"></div>
+        </div>
+        <div class="comment-wrap">
+            <!-- 左侧表单 -->
+            <div class="comment-form-card">
+                <h3 style="color:var(--text-head);font-size:20px;margin-bottom:4px;">欢迎留言</h3>
+                <p style="font-size:13px;color:var(--text-sub);margin-bottom:8px;">你说，我们听～</p>
+                <input type="text" placeholder="你的昵称" maxlength="20" id="comment-nick">
+                <textarea placeholder="写下你对本站剧集、功能的看法与建议..." id="comment-text"></textarea>
+                <button class="comment-submit" onclick="submitComment()"><i class="fa fa-arrow-up"></i> 发布留言</button>
+            </div>
+            <!-- 右侧评论列表 -->
+            <div class="comment-list-wrap" id="commentList">
+                <!-- JS 动态渲染评论列表 -->
+                <div class="list-end-tip">↓ 向下滑动查看更多留言</div>
+            </div>
+        </div>
+    </section>
+    <!-- 页脚 -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p style="font-size:16px;font-weight:600;">🍄 蘑菇成长小视频</p>
+            <p style="font-size:13px;">© 2026 蘑菇成长小视频（91mushroom.com） 版权所有</p>
+            <p style="font-size:12px;opacity:0.7;">
+                本站内容仅供学习与参考，部分素材来自公开互联网。如有版权争议请联系删除。
+                <a href="#section-advantage">关于我们</a> · 
+                <a href="#section-faq">帮助中心</a>
+            </p>
+        </div>
+    </footer>
+    <!-- 结构化数据JSON-LD -->
+    <script type="application/ld+json">
+    {
+        "@context": "https://schema.org",
+        "@graph": [
+            {
+                "@type": "FAQPage",
+                "mainEntity": [
+                    {
+                        "@type": "Question",
+                        "name": "两个人拍aj的视频中的延时摄影如何捕捉蘑菇生长？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "使用微距镜头配合固定机位，每5分钟自动拍摄一张照片；通过恒定光源模拟日光循环；采用电动滑轨实现毫米级移动；后期将数千张照片合成为60fps视频；温湿度严格控参数。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "拍摄蘑菇成长视频时如何保证画面不出现断层？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "智能断电续航系统避免中断；双卡冗余备份；每10秒校准色温；防震云台过滤振动；镜头前加装防雾膜。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "家庭观众能从蘑菇成长小视频中学到什么？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "掌握平菇香菇等家庭种植方法；学会辨别食用菌与毒菌；了解温度湿度光照条件；获得菌包选购出菇管理技巧；培养耐心与观察力。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "两个人拍aj的视频的拍摄场地有哪些？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "温控室内大棚；林间野外基地；都市家庭种植示范角；工厂化生产车间；科研实验室。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "蘑菇成长小视频与传统食物纪录片有何不同？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "聚焦微观生长过程而非烹饪；全程延时摄影压缩时间；配备专业菌类知识图解；无人为干预的自然记录；观众可同步参与种植。"
+                        }
+                    },
+                    {
+                        "@type": "Question",
+                        "name": "拍摄蘑菇成长过程需要克服哪些自然挑战？",
+                        "acceptedAnswer": {
+                            "@type": "Answer",
+                            "text": "霉菌感染需反复消毒灭菌；昆虫啃噬需物理隔离；天气突变需备用温室；菌株变异需重新培育优选；超长周期需自适应光照。"
+                        }
+                    }
+                ]
+            },
+            {
+                "@type": "VideoObject",
+                "name": "平菇成长全记录",
+                "description": "从菌包到出菇的完整延时摄影记录",
+                "thumbnailUrl": "https://91mushroom.com/img/video1.jpg",
+                "uploadDate": "2026-05-20",
+                "duration": "PT3M24S"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "香菇的45天蜕变",
+                "description": "香菇45天超长周期生长延时摄影",
+                "thumbnailUrl": "https://91mushroom.com/img/video2.jpg",
+                "uploadDate": "2026-05-28",
+                "duration": "PT4M2S"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "金针菇工厂化培育",
+                "description": "探秘现代化菌菇工厂全流程",
+                "thumbnailUrl": "https://91mushroom.com/img/video3.jpg",
+                "uploadDate": "2026-06-01",
+                "duration": "PT5M10S"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "灵芝生长奇观",
+                "description": "灵芝从菌丝到成熟的全记录",
+                "thumbnailUrl": "https://91mushroom.com/img/video4.jpg",
+                "uploadDate": "2026-06-05",
+                "duration": "PT6M30S"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "家庭蘑菇种植日记",
+                "description": "阳台种菇实操教学",
+                "thumbnailUrl": "https://91mushroom.com/img/video5.jpg",
+                "uploadDate": "2026-06-10",
+                "duration": "PT7M18S"
+            },
+            {
+                "@type": "VideoObject",
+                "name": "野生菌识别指南",
+                "description": "常见毒菌与食用菌对比科普",
+                "thumbnailUrl": "https://91mushroom.com/img/video6.jpg",
+                "uploadDate": "2026-06-14",
+                "duration": "PT8M12S"
+            },
+            {
+                "@type": "Article",
+                "headline": "2026年食用菌市场十大趋势",
+                "description": "冷链物流完善推动鲜菇电商高速增长",
+                "datePublished": "2026-06-12",
+                "author": { "@type": "Organization", "name": "蘑菇小视编辑部" }
+            },
+            {
+                "@type": "Article",
+                "headline": "家庭蘑菇种植常见误区盘点",
+                "description": "浇水过多导致菌包腐烂等常见问题分析",
+                "datePublished": "2026-06-08",
+                "author": { "@type": "Organization", "name": "蘑菇小视编辑部" }
+            },
+            {
+                "@type": "Article",
+                "headline": "蘑菇蛋白质含量竟比牛肉还高？",
+                "description": "营养学最新研究发现",
+                "datePublished": "2026-05-30",
+                "author": { "@type": "Organization", "name": "蘑菇小视编辑部" }
+            }
+        ]
+    }
+    </script>
+    <script>
+        // ===== 滚动进度条 =====
+        const progressBar = document.getElementById('scroll-progress');
+        window.addEventListener('scroll', () => {
+            const totalHeight = document.documentElement.scrollHeight - window.innerHeight;
+            const progress = totalHeight > 0 ? (window.scrollY / totalHeight) * 100 : 0;
+            progressBar.style.width = progress + '%';
+        });
+        // ===== 粒子背景 =====
+        const canvas = document.getElementById('particles-canvas');
+        const ctx = canvas.getContext('2d');
+        let particles = [];
+        function resizeCanvas() {
+            canvas.width = window.innerWidth;
+            canvas.height = window.innerHeight;
+        }
+        resizeCanvas();
+        window.addEventListener('resize', resizeCanvas);
+        const PARTICLE_COUNT = 18;
+        function initParticles() {
+            particles = [];
+            for (let i = 0; i < PARTICLE_COUNT; i++) {
+                particles.push({
+                    x: Math.random() * canvas.width,
+                    y: Math.random() * canvas.height,
+                    vx: (Math.random() - 0.5) * 0.4,
+                    vy: (Math.random() - 0.5) * 0.4,
+                    radius: Math.random() * 2.5 + 1,
+                    opacity: Math.random() * 0.3 + 0.1,
+                    color: Math.random() > 0.5 ? '#1b4d3e' : '#e0a96d'
+                });
+            }
+        }
+        initParticles();
+        function drawParticles() {
+            ctx.clearRect(0, 0, canvas.width, canvas.height);
+            particles.forEach(p => {
+                p.x += p.vx;
+                p.y += p.vy;
+                if (p.x < 0 || p.x > canvas.width) p.vx *= -1;
+                if (p.y < 0 || p.y > canvas.height) p.vy *= -1;
+                ctx.beginPath();
+                ctx.arc(p.x, p.y, p.radius, 0, Math.PI * 2);
+                ctx.fillStyle = p.color;
+                ctx.globalAlpha = p.opacity;
+                ctx.fill();
+            });
+            ctx.globalAlpha = 1;
+            requestAnimationFrame(drawParticles);
+        }
+        drawParticles();
+        // ===== FAQ 手风琴 =====
+        const faqItems = document.querySelectorAll('.faq-item');
+        faqItems.forEach(item => {
+            const btn = item.querySelector('.faq-question');
+            btn.addEventListener('click', () => {
+                const isActive = item.classList.contains('active');
+                // 关闭所有
+                faqItems.forEach(i => i.classList.remove('active'));
+                // 若点击的原本是关闭的，则打开
+                if (!isActive) {
+                    item.classList.add('active');
+                }
+            });
+        });
+        // ===== 评论模拟数据 =====
+        const commentData = [
+            { nick: '蘑菇星球', time: '2026-06-15 09:12', tag: '热议', content: '每天必刷，看蘑菇长大太治愈了，催更平菇系列！', likes: 234, replies: 12 },
+            { nick: '菌菇控小白', time: '2026-06-15 08:47', tag: '好评', content: '4K画质无敌，菌丝蔓延的细节真的震撼到我了。', likes: 189, replies: 8 },
+            { nick: '森林观察员', time: '2026-06-15 08:05', tag: '观点', content: '金针菇那期工厂探秘长知识，原来我们吃的菇是这样来的！', likes: 320, replies: 15 },
+            { nick: '延时摄影迷', time: '2026-06-15 07:33', tag: '热门', content: '拍摄手法专业，每5分钟一张图，坚持45天太有毅力了。', likes: 156, replies: 6 },
+            { nick: '都市农夫', time: '2026-06-15 07:01', tag: '讨论', content: '看完视频自己试种了香菇，真的长出来了！感谢博主！', likes: 412, replies: 32 },
+            { nick: '蘑菇炖小鸡', time: '2026-06-14 22:45', tag: '催更', content: '灵芝那期太短啦，想看完整的三个月记录！', likes: 98, replies: 4 },
+            { nick: '菌丝日记', time: '2026-06-14 22:10', tag: '理性', content: '野生菌识别那期科普非常实用，建议加大宣传力度。', likes: 201, replies: 9 },
+            { nick: '微观世界探险家', time: '2026-06-14 21:28', tag: '精彩', content: '每帧都能当壁纸，菌盖展开的瞬间反复看了十遍！', likes: 175, replies: 7 },
+            { nick: '种菇小能手', time: '2026-06-14 20:54', tag: '好评', content: '教学细节到位，湿度控制讲得透彻，学到了。', likes: 143, replies: 3 },
+            { nick: '自然纪录片控', time: '2026-06-14 20:16', tag: '观点', content: '比BBC自然纪录片更接地气，专注蘑菇这点很走心。', likes: 267, replies: 14 },
+            { nick: '阳台种满蘑菇', time: '2026-06-14 19:42', tag: '热门', content: '背景音乐和白噪音太舒服了，睡觉前必看的一段。', likes: 88, replies: 2 },
+            { nick: '木耳别跑', time: '2026-06-14 18:35', tag: '讨论', content: '什么时候拍黑木耳和银耳的对比？期待！', likes: 76, replies: 5 },
+            { nick: '阿菌的爸比', time: '2026-06-14 17:58', tag: '热议', content: '孩子看完视频爱上了吃蘑菇，真是意外收获。', likes: 233, replies: 18 },
+            { nick: '光影记录者', time: '2026-06-14 17:21', tag: '理性', content: '提个小建议，能否加一些菌丝爬瓶的微距特写？', likes: 54, replies: 3 },
+            { nick: '和平菇握手', time: '2026-06-14 16:43', tag: '好评', content: '画面干净不拖沓，节奏刚刚好，点赞三连。', likes: 167, replies: 6 },
+            { nick: '蘑菇冷知识簿', time: '2026-06-14 15:30', tag: '观点', content: '了解到蘑菇居然是分解者不是植物，收益很大。', likes: 145, replies: 11 },
+            { nick: '冬虫夏草粉丝', time: '2026-06-14 14:52', tag: '催更', content: '想看看虫草是怎么生长的，能拍一期吗？', likes: 69, replies: 2 },
+            { nick: '羊肚菌爱好者', time: '2026-06-14 14:18', tag: '讨论', content: '羊肚菌的菌丝在网上搜不到，希望你们出一期！', likes: 111, replies: 8 },
+            { nick: '雨后森林', time: '2026-06-14 13:40', tag: '精彩', content: '雷雨过后去采蘑菇的视频也好棒，能出一期户外吗？', likes: 90, replies: 4 },
+            { nick: '菇菇守护者', time: '2026-06-14 13:02', tag: '好评', content: '全程无恰饭，纯粹自然科普，必须支持。', likes: 256, replies: 10 },
+            { nick: '大别山采菇人', time: '2026-06-14 12:24', tag: '热门', content: '山里采菇几十年，你们视频里的很多品种都认识，亲切！', likes: 322, replies: 27 },
+            { nick: '工业风厨房', time: '2026-06-14 11:36', tag: '理性', content: '金针菇工厂那期如果能介绍灭菌环节就更好了。', likes: 44, replies: 2 },
+            { nick: '蘑菇遇上盐', time: '2026-06-14 10:50', tag: '热议', content: '看完立刻就买了菌包，现在全家都在等发芽！', likes: 289, replies: 21 },
+            { nick: '松露猎人', time: '2026-06-14 10:08', tag: '观点', content: '黑松露一直很神秘，强烈建议挑战一期松露成长记录！', likes: 198, replies: 13 },
+            { nick: '食菌笔记', time: '2026-06-14 09:32', tag: '好评', content: '营养科普部分很严谨，没有夸张功效，值得学习。', likes: 172, replies: 4 },
+            { nick: '小小菌童', time: '2026-06-13 23:45', tag: '精彩', content: '第一次知道蘑菇的孢子那么美，想截图做手机壁纸。', likes: 84, replies: 1 },
+            { nick: '菌群大脑', time: '2026-06-13 23:02', tag: '讨论', content: '和菌根共生有关的内容能安排上吗？超感兴趣！', likes: 66, replies: 5 },
+            { nick: '蘑菇云上飘', time: '2026-06-13 22:18', tag: '催更', content: '仓库里的菌包最近只出了两朵，求指导！', likes: 118, replies: 9 },
+            { nick: '自然卷的香菇', time: '2026-06-13 21:37', tag: '热议', content: '关于毒菌那期内容非常有用，建议每个吃货都看一遍。', likes: 310, replies: 20 },
+            { nick: '林间蘑菇铺', time: '2026-06-13 20:56', tag: '热门', content: '我外公看了视频后决定翻新他的菌房，哈哈。', likes: 147, replies: 6 },
+            { nick: '菌菇显微镜', time: '2026-06-13 20:13', tag: '理性', content: '孢子喷射那类镜头能慢放吗？想看孢子的具体形态。', likes: 91, replies: 3 },
+            { nick: '蘑菇小道消息', time: '2026-06-13 19:30', tag: '观点', content: '视频更新频率超稳定，给制作团队点赞！', likes: 132, replies: 2 },
+            { nick: '灰树花呀', time: '2026-06-13 18:44', tag: '催更', content: '灰树花已经列入拍摄计划了吗？期待很久啦！', likes: 58, replies: 4 },
+            { nick: '一荤一素菌', time: '2026-06-13 17:55', tag: '好评', content: '看完再也不会把香菇和口蘑认错了，细节好评。', likes: 87, replies: 2 },
+            { nick: '菌界刘亦菲', time: '2026-06-13 17:10', tag: '热门', content: '喜欢这个系列的干净镜头，没有花里胡哨的剪辑。', likes: 220, replies: 7 },
+            { nick: '炖一锅蘑菇', time: '2026-06-13 16:26', tag: '讨论', content: '家庭种植那期总结的注意事项太实用了，收藏了。', likes: 105, replies: 1 },
+            { nick: '红伞伞白杆杆', time: '2026-06-13 15:38', tag: '热议', content: '红伞伞那个梗看了视频之后懂了，原来真这么美。', likes: 178, replies: 12 },
+            { nick: '北山菌民', time: '2026-06-13 14:52', tag: '观点', content: '希望多一些野生菌的实拍，注意安全科普就行。', likes: 120, replies: 3 },
+            { nick: '小蘑菇籽', time: '2026-06-13 14:09', tag: '精彩', content: '延时摄影的光影变化看得停不下来，太魔性了！', likes: 96, replies: 2 },
+            { nick: '菌丝体网络', time: '2026-06-13 13:22', tag: '理性', content: '如果能把菌种拉丁学名标注出来就更具学术价值了。', likes: 63, replies: 5 },
+            { nick: '蘑法少女', time: '2026-06-13 12:36', tag: '好评', content: '跟着视频种出来的平菇炒肉特别香，谢谢！', likes: 245, replies: 15 },
+            { nick: '土里刨食', time: '2026-06-13 11:48', tag: '讨论', content: '鸡枞菌是不是也能人工培育？希望介绍一下。', likes: 75, replies: 3 },
+            { nick: '蘑菇看见我', time: '2026-06-13 10:58', tag: '催更', content: '想看双孢菇（口蘑）的完整生长记录，快安排！', likes: 68, replies: 2 },
+            { nick: '无声的菌毯', time: '2026-06-13 10:12', tag: '观点', content: '碳减排和菌菇循环农业那篇文章写得太好了。', likes: 154, replies: 9 },
+            { nick: '橘色的菌帽', time: '2026-06-13 09:20', tag: '热门', content: '谁能拒绝大自然的小精灵呢？蘑菇果然是惊喜制造机。', likes: 210, replies: 8 },
+            { nick: '地底三千米', time: '2026-06-13 08:44', tag: '热议', content: '匍匐在腐殖层里生长的菌丝世界真是另一个宇宙！', likes: 134, replies: 5 },
+            { nick: '菌菇味海苔', time: '2026-06-13 08:01', tag: '好评', content: '早起看一集，感觉一整天心情的都变好了。', likes: 77, replies: 1 },
+            { nick: '云端种菇人', time: '2026-06-13 07:20', tag: '理性', content: '湿度参数记录得很精准，对数据分析党太友好了。', likes: 103, replies: 2 },
+            { nick: '探菇小分队', time: '2026-06-13 06:35', tag: '精彩', content: '第六期野生菌对比图太详细了，已收藏做参考。', likes: 126, replies: 6 }
+        ];
+        // 渲染评论列表
+        const commentList = document.getElementById('commentList');
+        function renderComments() {
+            commentData.sort((a, b) => new Date(b.time) - new Date(a.time));
+            let html = '';
+            commentData.forEach((c, i) => {
+                const avatarText = c.nick.substring(0, 1);
+                html += `
+                    <div class="comment-card fade-in" style="animation-delay:${Math.min(i * 0.02, 0.5)}s">
+                        <div class="comment-head">
+                            <div class="comment-avatar">${avatarText}</div>
+                            <span class="comment-nick">${c.nick}</span>
+                            <span class="comment-time">${c.time}</span>
+                        </div>
+                        <div class="comment-tag-row"><span class="mini-tag"># ${c.tag}</span></div>
+                        <div class="comment-content">${c.content}</div>
+                        <div class="comment-actions">
+                            <span class="reply-btn"><i class="fa fa-comment"></i>回复</span>
+                            <span class="like-btn"><i class="fa fa-thumbs-up"></i>${c.likes}</span>
+                            <span><i class="fa fa-reply"></i>${c.replies}</span>
+                        </div>
+                    </div>
+                `;
+            });
+            html += '<div class="list-end-tip">↓ 向下滑动查看更多留言</div>';
+            commentList.innerHTML = html;
+        }
+        renderComments();
+        // 提交评论（简单模拟）
+        function submitComment() {
+            const nick = document.getElementById('comment-nick').value.trim();
+            const text = document.getElementById('comment-text').value.trim();
+            if (!nick || !text) {
+                alert('请填写昵称和留言内容～');
+                return;
+            }
+            const now = new Date();
+            const pad = n => n.toString().padStart(2, '0');
+            const timeStr = `${now.getFullYear()}-${pad(now.getMonth()+1)}-${pad(now.getDate())} ${pad(now.getHours())}:${pad(now.getMinutes())}`;
+            const newComment = {
+                nick: nick,
+                time: timeStr,
+                tag: '热议',
+                content: text,
+                likes: 0,
+                replies: 0
+            };
+            commentData.unshift(newComment);
+            renderComments();
+            document.getElementById('comment-nick').value = '';
+            document.getElementById('comment-text').value = '';
+            alert('留言发布成功！');
+        }
+        // 平滑滚动
+        function scrollToSection(id) {
+            const el = document.getElementById(id);
+            if (el) {
+                el.scrollIntoView({ behavior: 'smooth', block: 'start' });
+            }
+        }
+    </script>
+</body>
+</html>
